@@ -81,4 +81,6 @@ Clone this repository or download Student Performance Dashboard.pbix.
 
 Open the file in Microsoft Power BI Desktop.
 
-Use the left sidebar slicers to filter cohorts, or Right-Click → Drillthrough → Student Profile on any student row.
+Use the left sidebar slicers to filter cohorts, or Right-Click → Drillthrough → Student Profile on any student row
+https://github.com/Kunalofficialai/student_performance-Practical-    
+    KUNAL RAJPUT
